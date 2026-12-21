@@ -4,6 +4,11 @@ All notable changes to this project are documented in this file.
 
 ## [Unreleased]
 
+### Changed
+
+- Tighten the mitochondrial QC threshold from 15 to 10 in `scripts/02_qc_cluster_marker.R` for revision 1
+- Update QC parameters and revision notes in `docs/analysis_notes.md`
+
 ## [1.0.0] - 2026-12-21
 
 ### Added
