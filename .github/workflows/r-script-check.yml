@@ -1,0 +1,35 @@
+name: R script syntax check
+
+on:
+  push:
+    branches: [main, dev, revision_1]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Parse R scripts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up R
+        uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: release
+
+      - name: Check that all R scripts can be parsed
+        run: |
+          Rscript -e 'files <- list.files("scripts", pattern = "\\.[Rr]$", full.names = TRUE); for (f in files) { cat("Checking", f, "\n"); parse(f) }'
+
+      - name: Check that no large data files were committed
+        run: |
+          if git ls-files | grep -Ei '\.(rds|h5|h5ad|h5seurat|loom|fastq|fq|bam|sam|cram|mtx|gz|zip|tar)$'; then
+            echo "Large data files should be ignored by .gitignore."
+            exit 1
+          fi
+          echo "No large data files tracked."
