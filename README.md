@@ -1,6 +1,6 @@
 # scRNAseq-system-immunology-demo-2026101541
 
-![R script syntax check](https://github.com/CCBDDBA/scRNAseq-system-immunology-demo-2026101541/actions/workflows/r-script-check.yml/badge.svg)
+![R script syntax check](https://github.com/BACADCB/scRNAseq-system-immunology-demo-2026101541/actions/workflows/r-script-check.yml/badge.svg)
 
 ## Project overview
 

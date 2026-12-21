@@ -7,9 +7,9 @@
 ## 0. 项目信息
 
 ```text
-GitHub 账号：CCBDDBA
+GitHub 账号：BACADCB
 仓库名：scRNAseq-system-immunology-demo-2026101541
-远程地址：https://github.com/CCBDDBA/scRNAseq-system-immunology-demo-2026101541.git
+远程地址：git@github.com:BACADCB/scRNAseq-system-immunology-demo-2026101541.git
 本地分支：main（稳定版）、revision_1（待合并的修订分支）
 本地标签：v1.0.0
 ```
@@ -41,6 +41,8 @@ git push origin v1.0.0
 ```
 
 如果首次推送时提示登录，按浏览器 / VS Code 提示完成 GitHub 认证后重试。
+
+本项目使用 SSH 推送。如提示 `Permission denied (publickey)`，请确认已将本机 SSH 公钥添加到该 GitHub 账号：`Settings → SSH and GPG keys → New SSH key`。
 
 验证远程分支和标签：
 
@@ -197,7 +199,7 @@ v1.1.0 - Tighter mitochondrial QC threshold
 主题：作业_04_曾越_2026101541
 正文：
 老师好，本次作业的 GitHub 项目链接为：
-https://github.com/CCBDDBA/scRNAseq-system-immunology-demo-2026101541
+https://github.com/BACADCB/scRNAseq-system-immunology-demo-2026101541
 ```
 
 注意：
