@@ -118,6 +118,7 @@ See [`docs/advanced_usage.md`](docs/advanced_usage.md) for the step-by-step inst
 | Version | Tag | Description |
 |---------|-----|-------------|
 | 1.0.0 | `v1.0.0` | Initial stable version of the scRNA-seq analysis workflow |
+| 1.1.0 | `v1.1.0` | Tighten mitochondrial QC threshold from 15 to 10 and update revision notes |
 
 ## Notes
 
